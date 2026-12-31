@@ -1,0 +1,41 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.status-available,
+.status-completed {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.status-confirmed {
+  background-color: var(--color-info-bg);
+  color: var(--color-info-text);
+}
+
+.status-pending,
+.status-maintenance {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning-text);
+}
+
+.status-cancelled,
+.status-unavailable {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+}

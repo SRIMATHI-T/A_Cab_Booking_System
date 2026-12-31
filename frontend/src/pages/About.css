@@ -1,0 +1,145 @@
+.about-hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  color: #ffffff;
+  padding: 4.5rem 0;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  max-width: 720px;
+  margin: 0 auto 1rem;
+  line-height: 1.15;
+}
+
+.about-hero p {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.about-content {
+  padding: 3.5rem 1.25rem 4.5rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.about-story {
+  padding: 2rem;
+}
+
+.about-story h2 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.about-story p {
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+  line-height: 1.75;
+}
+
+.about-story p:last-child {
+  margin-bottom: 0;
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.about-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.75rem 1rem;
+}
+
+.about-stat strong {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-accent-text);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.about-stat span {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.about-values {
+  margin-bottom: 3.5rem;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.value-card {
+  padding: 1.75rem;
+  border-top: 3px solid var(--color-accent);
+}
+
+.value-card h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.value-card p {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+.about-cta {
+  padding: 2rem 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  background: var(--color-surface);
+}
+
+.about-cta h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.about-cta p {
+  color: var(--color-text-secondary);
+  margin-top: 0.25rem;
+}
+
+.about-cta-btns {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .about-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}

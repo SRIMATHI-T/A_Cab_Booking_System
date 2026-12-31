@@ -1,0 +1,58 @@
+.booking-status-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.status-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.52rem 1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.status-tab:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.status-tab.is-active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 0.4rem;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: var(--color-surface-muted);
+  color: var(--color-primary);
+}
+
+.status-tab.is-active .tab-count {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.route-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  max-width: 240px;
+}
